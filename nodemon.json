@@ -1,0 +1,7 @@
+{
+  "exec": "ts-node ./src/index.ts",
+  "ext": "ts,js,json",
+  "ignore": ["src/**/*.spec.ts", "node_modules"],
+  "watch": ["src", "nodemon.json", "index.ts"]
+  
+}
